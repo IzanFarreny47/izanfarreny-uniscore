@@ -1,0 +1,56 @@
+@startuml
+
+top to bottom direction
+
+' ---------------------------- Model ----------------------------
+class UniScore {}
+
+class Usuari {}
+class Alumne {}
+class Professor {}
+
+class Assignatura {}
+class Classe {}
+class Teoria {}
+class Laboratori {}
+class Problemes {}
+
+class MetodeAvaluacio {}
+class Examen {}
+class Practica {}
+
+class Valoracio {}
+class ValoracioEstrelles {}
+class ValoracioComentari {}
+
+class Estadistiques {}
+' ---------------------------- Relacions ----------------------------
+UniScore "1" *-- "1..*" Assignatura: Conté
+UniScore "1" o-- "1..*" Usuari: Té
+
+Alumne --|> Usuari
+Professor --|> Usuari
+
+ValoracioComentari --|> Valoracio
+ValoracioEstrelles --|> Valoracio
+
+Assignatura "1" o-- "*" Alumne : Té
+Assignatura "1" o-- "1..*" Professor : Assignada a
+Assignatura "1" -- "*" Valoracio : Rep
+Assignatura "1" *-- "1..*" Classe: Conté
+Assignatura "1" *-- "1..*" MetodeAvaluacio: Conté
+
+Classe <|-- Teoria
+Classe <|-- Laboratori
+Classe <|-- Problemes
+
+Alumne "1" -- "*" Valoracio : Realitza
+
+Professor "1" -- "*" Estadistiques: Pot veure
+
+Valoracio "*" -- "1" Estadistiques : Genera
+
+MetodeAvaluacio <|-- Examen
+MetodeAvaluacio <|-- Practica
+
+@enduml

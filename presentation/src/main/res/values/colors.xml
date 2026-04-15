@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey">#CCCCCC</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="gris_suave">#CCCCCC</color>
+    <color name="GrisOscuro">#222222</color>
+    <color name="GrisClaro">#F2F2F2</color>
+    <color name="GrisMedio">#757575</color>
+    <color name="VerdeMitja">#4CAF50</color>
+    <color name="GrisMitjà">#444444</color>
+    <color name="GrisClarHint">#888888</color>
+    <color name="MoratAccent">#6200EE</color>
+    <color name="PrimarioMorat">#6200EE</color>
+    <color name="GrisMuyOscuro">#333333</color>
+    <color name="Azur">#3EC8FF</color>
+    <color name="Orange">#FFA500</color>
+    <color name="GrisClaroMedio">#777777</color>
+    <color name="GrisMoltSuau">#666666</color>
+    <color name="GrisTextSuau">#777777</color>
+    <color name="fonsLilaClar">#F3E5F5</color>
+    <color name="blanc">#FFFFFF</color>
+    <color name="lilaFosc">#4A148C</color>
+    <color name="lilaMig">#6A1B9A</color>
+    <color name="fons_lila_clar">#F3E5F5</color>
+    <color name="text_lila_fosc">#4A148C</color>
+    <color name="GrisClaroOscuro">#DDDDDD</color>
+    <color name="text_lila_mig">#6A1B9A</color>
+    <color name="fons_gris_clar">#F6F8FA</color>
+    <color name="vora_gris">#D5D4D4</color>
+    <color name="gradient_inici">#3EC8FF</color>
+    <color name="gradient_fi">#A259F7</color>
+    <color name="oval_color_fons">#D6D4FF</color>
+    <color name="gradient_start">#E660A5FA</color>
+    <color name="gradient_end">#E68B5CF6</color>
+    <color name="blau_clar">#D6E4FF</color>
+    <color name="colorAccent">#6200EE</color>
+    <color name="casino">#006400</color>
+
+
+
+
+</resources>

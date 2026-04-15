@@ -1,0 +1,16 @@
+<resources>
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Text Appearance per a menú -->
+    <style name="TextMenuOption">
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Ripple transparent per a pressió -->
+    <style name="MenuItemRipple">
+        <item name="android:selectableItemBackgroundBorderless">?attr/selectableItemBackgroundBorderless</item>
+    </style>
+</resources>

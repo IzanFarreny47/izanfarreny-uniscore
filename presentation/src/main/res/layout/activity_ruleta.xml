@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/casino">
+
+    <!-- Fons de felt verd -->
+
+    <!-- Contenidor per la ruleta i la bola -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/felt" />
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true">
+
+        <FrameLayout
+            android:layout_width="300dp"
+            android:layout_height="300dp">
+
+            <ImageView
+                android:id="@+id/ruletaCapa1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/roulette_1"
+                android:scaleType="fitXY" />
+        </FrameLayout>
+
+        <!-- Contenidor de les capes de la ruleta -->
+        <FrameLayout
+            android:id="@+id/ruletaContainer"
+            android:layout_width="300dp"
+            android:layout_height="300dp">
+
+            <!-- Capes de la ruleta -->
+            <ImageView
+                android:id="@+id/ruletaCapa2"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/roulette_2"
+                android:scaleType="fitXY" />
+
+            <ImageView
+                android:id="@+id/ruletaCapa3"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/roulette_3"
+                android:scaleType="fitXY" />
+
+            <ImageView
+                android:id="@+id/ruletaCapa4"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/roulette_4"
+                android:scaleType="fitXY" />
+
+            <ImageView
+                android:id="@+id/ruletaCapa5"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/roulette_5"
+                android:scaleType="fitXY" />
+        </FrameLayout>
+
+        <!-- Bola de la ruleta -->
+        <ImageView
+            android:id="@+id/bola"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:layout_gravity="center"
+            android:src="@drawable/bola_ruleta"
+            android:translationY="-125dp" />
+    </FrameLayout>
+
+    <Button
+        android:id="@+id/ee"
+        android:layout_width="41dp"
+        android:layout_height="31dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginLeft="16dp"
+
+        android:backgroundTint="#00FFFFFF" />
+</RelativeLayout>

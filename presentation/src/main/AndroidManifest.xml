@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+
+    <application
+        android:name="edu.ub.projecte_2ampi.MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Projecte2ampi"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".presentation.ui.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.LoginActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.MainActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.AssignaturaActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.AssignaturaProfessorActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.UsuariPerfilActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.ValoracioAssignaturaActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.ValoracioEvaluationMethodActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.ValoracioProfessorActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.ValoracioClasseActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.ConfiguracioActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.CanviarContrassenyaActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.RuletaAssignaturesActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".presentation.ui.SimpleSolitaireActivity"
+            android:exported="false">
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.EstadistiquesActivity"
+            android:exported="false">
+        </activity>
+
+    </application>
+
+</manifest>

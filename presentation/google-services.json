@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957251251771",
+    "project_id": "projecte2ampi-a0c7888e",
+    "storage_bucket": "projecte2ampi-a0c7888e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957251251771:android:d7869a84e2684f7682f61e",
+        "android_client_info": {
+          "package_name": "edu.ub.projecte_2ampi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwT58lJm7odkzLaMeLyv-SLm9VatKziHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

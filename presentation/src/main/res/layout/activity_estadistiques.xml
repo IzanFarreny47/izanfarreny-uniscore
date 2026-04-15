@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/act_estadistiques"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/GrisClaro">
+
+        <!-- Assignatura -->
+        <TextView
+            android:id="@+id/titol_estadistiques_assignatura"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gràfica de valoracions de l'assignatura"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <com.github.mikephil.charting.charts.HorizontalBarChart
+            android:id="@+id/GraficaAssignatura"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"/>
+
+        <TextView
+            android:id="@+id/estadistiques_assignatura"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- Classe Teoria -->
+        <TextView
+            android:id="@+id/titol_estadistiques_teoria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Valoracions Classe de Teoria"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <com.github.mikephil.charting.charts.HorizontalBarChart
+            android:id="@+id/GraficaClasseTeoria"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"/>
+
+        <TextView
+            android:id="@+id/estadistiques_ClasseTeoria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- Classe Problemes -->
+        <TextView
+            android:id="@+id/titol_estadistiques_problemes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Valoracions Classe de Problemes"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <com.github.mikephil.charting.charts.HorizontalBarChart
+            android:id="@+id/GraficaClasseProblemes"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"/>
+
+        <TextView
+            android:id="@+id/estadistiques_ClasseProblemes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- Classe Laboratori -->
+        <TextView
+            android:id="@+id/titol_estadistiques_laboratori"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Valoracions Classe de Laboratori"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <com.github.mikephil.charting.charts.HorizontalBarChart
+            android:id="@+id/GraficaClasseLaboratori"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"/>
+
+        <TextView
+            android:id="@+id/estadistiques_ClasseLaboratori"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- 1r Parcial -->
+        <TextView
+            android:id="@+id/titol_estadistiques_1rParcial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Valoracions del 1r Parcial"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <com.github.mikephil.charting.charts.HorizontalBarChart
+            android:id="@+id/Grafica1rParcial"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"/>
+
+        <TextView
+            android:id="@+id/estadistiques_1rParcial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- 2n Parcial -->
+        <TextView
+            android:id="@+id/titol_estadistiques_2nParcial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Valoracions del 2n Parcial"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <com.github.mikephil.charting.charts.HorizontalBarChart
+            android:id="@+id/Grafica2nParcial"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"/>
+
+        <TextView
+            android:id="@+id/estadistiques_2nParcial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- Projecte -->
+        <TextView
+            android:id="@+id/titol_estadistiques_projecte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Valoracions del Projecte"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <com.github.mikephil.charting.charts.HorizontalBarChart
+            android:id="@+id/GraficaProjecte"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"/>
+
+        <TextView
+            android:id="@+id/estadistiques_Projecte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- Botó descàrrega -->
+        <Button
+            android:id="@+id/boto_descarregar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Descarregar estadístiques"
+            />
+
+
+
+    </LinearLayout>
+</ScrollView>

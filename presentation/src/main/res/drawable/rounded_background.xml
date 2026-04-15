@@ -1,0 +1,15 @@
+<!-- res/drawable/rounded_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color de fons blanc -->
+    <solid android:color="@color/white" />
+
+    <!-- Cantonades arrodonides -->
+    <corners android:radius="16dp" />
+
+    <!-- Omplert interior perquè el contingut no quedi enganxat als marges -->
+    <padding
+        android:left="12dp"
+        android:top="12dp"
+        android:right="12dp"
+        android:bottom="12dp" />
+</shape>
